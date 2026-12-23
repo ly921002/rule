@@ -7,7 +7,6 @@ rule-anchor:
   # 节点选择
   G1: &G1 {type: select, proxies: [ 全部自动, 全部手动, DIRECT,REJECT]}
   S1: &S1 {type: select, proxies: [ 全部自动, 全部手动, DIRECT,REJECT]}
-  S5: &S5 {type: url-test, proxies: [DIRECT,REJECT], interval: 3600, lazy: true, url: "http://connect.rom.miui.com/generate_204"}
   # 节点筛选
   HK: &HK "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美)).)*$"
   JP: &JP "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美)).)*$"
@@ -142,7 +141,6 @@ proxy-groups:
   - {name: Apple, <<: *S1, icon: "https://raw.githubusercontent.com/s0lnce/mofish-icon/refs/heads/main/mihomo/pure/corner/apple.png"}
   - {name: 广告拦截, <<: *S1, icon: *Auto}
   - {name: 漏网之鱼, <<: *S1, icon: "https://raw.githubusercontent.com/s0lnce/mofish-icon/refs/heads/main/mihomo/pure/corner/final.png"}
-  - {name: 延迟辅助, <<: *S5, icon: *Auto}
   - {name: GLOBAL, <<: *G1, icon: "https://raw.githubusercontent.com/s0lnce/mofish-icon/refs/heads/main/mihomo/pure/corner/all.png"}
 
 rules:
