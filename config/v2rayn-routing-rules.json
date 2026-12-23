@@ -1,0 +1,88 @@
+[
+  { "port": "443", "network": "udp", "outboundTag": "block", "enabled": true, "remarks": "阻断udp443" },
+  { "outboundTag": "block", "domain": ["geosite:category-ads-all", "reject-list.txt"], "enabled": true, "remarks": "广告域名" },
+  { "outboundTag": "block", "domain": ["geosite:win-spy", "geosite:win-extra"], "enabled": false, "remarks": "Windows隐私跟踪(慎用)" },
+  { "outboundTag": "block", "domain": ["geosite:win-update"], "enabled": false, "remarks": "Windows系统更新(慎用)" },
+  { "outboundTag": "block", "domain": ["geosite:category-porn"], "enabled": false, "remarks": "成人内容(按需启用)" },
+  { "outboundTag": "block", "domain": ["geosite:category-telemetry", "geosite:category-ads-and-telemetry"], "enabled": false, "remarks": "遥测与广告统计(按需启用)" },
+  { "outboundTag": "direct", "protocol": ["bittorrent"], "enabled": true, "remarks": "BT直连" },
+  { "outboundTag": "direct", "ip": ["geoip:private"], "enabled": true, "remarks": "绕过局域网IP" },
+  { "outboundTag": "direct", "domain": ["geosite:private"], "enabled": true, "remarks": "绕过局域网域名" },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:240713.xyz", "domain:ly.ddns-ip.net", "domain:ly.ip-ddns.com",
+      "domain:ljycn.dpdns.org", "domain:lycn.qzz.io", "domain:lys.de5.net", "domain:ljycn.com"
+    ],
+    "enabled": true, "remarks": "我的域名"
+  },
+  { "outboundTag": "direct", "domain": ["geosite:microsoft"], "enabled": true, "remarks": "微软" },
+  { "outboundTag": "direct", "domain": ["geosite:apple-cn"], "enabled": true, "remarks": "Apple中国可直连域名" },
+  { "outboundTag": "direct", "domain": ["geosite:google-cn"], "enabled": true, "remarks": "Google中国可直连域名" },
+  { "outboundTag": "direct", "domain": ["geosite:category-cdn-cn"], "enabled": true, "remarks": "国内CDN" },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:apple-cn", "geosite:aws-cn", "geosite:category-ai-cn",
+      "geosite:category-automobile-cn", "geosite:category-bank-cn", "geosite:category-blog-cn",
+      "geosite:category-cdn-cn", "geosite:category-collaborate-cn", "geosite:category-dev-cn",
+      "geosite:category-documents-cn", "geosite:category-education-cn", "geosite:category-electronic-cn",
+      "geosite:category-enterprise-query-platform-cn", "geosite:category-entertainment-cn",
+      "geosite:category-food-cn", "geosite:category-game-accelerator-cn", "geosite:category-games-cn",
+      "geosite:category-hospital-cn", "geosite:category-httpdns-cn", "geosite:category-logistics-cn",
+      "geosite:category-media-cn", "geosite:category-mooc-cn", "geosite:category-netdisk-cn",
+      "geosite:category-network-security-cn", "geosite:category-ntp-cn",
+      "geosite:category-number-verification-cn", "geosite:category-outsource-cn",
+      "geosite:category-scholar-cn", "geosite:category-securities-cn",
+      "geosite:category-social-media-cn", "geosite:category-wiki-cn",
+      "geosite:china-list", "geosite:cloudflare-cn", "geosite:geolocation-cn",
+      "geosite:google-cn", "geosite:hsbc-cn", "geosite:located-in-cn",
+      "geosite:mihoyo-cn", "geosite:private", "geosite:tld-cn"
+    ],
+    "enabled": true, "remarks": "全部中国类别域名(40个)"
+  },
+  { "outboundTag": "direct", "ip": ["geoip:cn"], "enabled": true, "remarks": "绕过中国IP" },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn", "geosite:china-list", "geosite:tld-cn",
+      "domain:hidencloud.com", "domain:xmwsyy.com", "domain:jianzhuxuezhang.com",
+      "domain:weirdhost.xyz", "domain:woiden.id", "domain:hax.co.id",
+      "domain:pufferhost.com", "domain:gkinto.com"
+    ],
+    "enabled": true, "remarks": "绕过中国域名"
+  },
+  { "outboundTag": "direct", "ip": ["geoip:cloudflare"], "enabled": true, "remarks": "cloudflareIP" },
+  { "outboundTag": "direct", "domain": ["domain:cloudflare.com", "geosite:cloudflare"], "enabled": true, "remarks": "cloudflare域名" },
+  { "outboundTag": "proxy", "ip": ["geoip:telegram"], "enabled": true, "remarks": "telegramIP" },
+  { "outboundTag": "proxy", "ip": ["geoip:twitter"], "enabled": true, "remarks": "twitterIP" },
+  { "outboundTag": "proxy", "ip": ["geoip:facebook"], "enabled": true, "remarks": "facebookIP" },
+  { "outboundTag": "proxy", "ip": ["geoip:google"], "enabled": true, "remarks": "googleIP" },
+  { "outboundTag": "proxy", "ip": ["geoip:netflix"], "enabled": true, "remarks": "netflixIP" },
+  { "outboundTag": "proxy", "domain": ["geosite:telegram", "geosite:twitter", "geosite:facebook"], "enabled": true, "remarks": "telegram/twitter/facebook域名" },
+  { "outboundTag": "proxy", "domain": ["geosite:geolocation-!cn", "geosite:gfw"], "enabled": true, "remarks": "非中国域名" },
+  { "outboundTag": "proxy", "domain": ["geosite:greatfire", "geosite:category-anticsensorship"], "enabled": false, "remarks": "GFWList与GreatFire" },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:blocked-in-cn", "geosite:bytedance-ai-!cn", "geosite:category-ai-!cn",
+      "geosite:category-ai-chat-!cn", "geosite:category-browser-!cn", "geosite:category-cdn-!cn",
+      "geosite:category-doh", "geosite:category-games-!cn", "geosite:category-netdisk-!cn",
+      "geosite:category-proxy-tunnels", "geosite:category-scholar-!cn",
+      "geosite:category-social-media-!cn", "geosite:category-vpnservices",
+      "geosite:geolocation-!cn", "geosite:gfw", "geosite:gfwlist-cn",
+      "geosite:greatfire", "geosite:tld-!cn"
+    ],
+    "enabled": true, "remarks": "全部非中国类别域名(18个)"
+  },
+  { "outboundTag": "proxy", "domain": ["geosite:netflix"], "enabled": false, "remarks": "流媒体-奈飞(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:youtube"], "enabled": false, "remarks": "流媒体-YouTube(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:openai"], "enabled": false, "remarks": "AI-ChatGPT/OpenAI(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:anthropic"], "enabled": false, "remarks": "AI-Claude/Anthropic(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:github"], "enabled": false, "remarks": "开发-GitHub(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:gitlab", "geosite:docker"], "enabled": false, "remarks": "开发-GitLab/Docker(按需启用)" },
+  { "outboundTag": "proxy", "domain": ["geosite:category-proxy-tunnels", "geosite:category-vpnservices"], "enabled": false, "remarks": "代理与VPN服务(按需启用)" },
+  { "outboundTag": "direct", "domain": ["geosite:category-games@cn"], "enabled": false, "remarks": "国内游戏@cn(按需启用)" },
+  { "outboundTag": "direct", "domain": ["geosite:category-scholar@cn"], "enabled": false, "remarks": "国内学术@cn(按需启用)" },
+  { "port": "", "network": "tcp,udp", "outboundTag": "proxy", "enabled": true, "remarks": "漏网之鱼" }
+]
