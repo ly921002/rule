@@ -3,7 +3,7 @@
 # 因为DNS流程较多，尽可能用本地搭建DNS开启乐观缓存。
 # 因为配置里开启了绕过大陆，google商店会无法更新，可以尝试把 "+.googleapis.cn"  "+.xn--ngstr-lra8j.com" 两个域名后缀指定走国外DNS，同时rules里添加走代理，理论上可以解决，或者关闭绕过大陆。
 rule-anchor:
-  P: &P {type: http, interval: 0, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300}, exclude-filter: "官网|剩余|流量|套餐|订阅|直连|到期时间|Expire Date|Traffic|ExpireDate", proxy: 直连}
+  P: &P {type: http, interval: 0, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300}, exclude-filter: "官网|剩余|流量|套餐|订阅|直连|到期时间|Expire Date|Traffic|ExpireDate", proxy: DIRECT}
   # 节点选择
   G1: &G1 {type: select, proxies: [ 全部自动, 全部手动, DIRECT,REJECT]}
   S1: &S1 {type: select, proxies: [ 全部自动, 全部手动, DIRECT,REJECT]}
