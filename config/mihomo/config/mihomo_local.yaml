@@ -148,7 +148,17 @@ rules:
   - RULE-SET,private_ip,DIRECT,no-resolve
   - RULE-SET,private_domain,DIRECT
 
+
+  - DOMAIN-SUFFIX,240713.xyz,DIRECT
+  - DOMAIN-SUFFIX,ljycn.com,DIRECT
+  - DOMAIN-SUFFIX,ljycn.dpdns.org,DIRECT
+  - DOMAIN-SUFFIX,lycn.qzz.io,DIRECT
+  - DOMAIN-SUFFIX,lys.cc.cd,DIRECT
+  - DOMAIN-SUFFIX,lys.de5.net,DIRECT
+  - DOMAIN-SUFFIX,lys.ccwu.cc,DIRECT
+  - DOMAIN-SUFFIX,lys.us.ci,DIRECT
   - RULE-SET,ad_domain,广告拦截
+
   - RULE-SET,ai_domain,AI
   - RULE-SET,youtube_domain,YouTube
   - RULE-SET,google_domain,Google
