@@ -1,5 +1,6 @@
 [
   {
+    "type": "field",
     "port": "443",
     "network": "udp",
     "outboundTag": "block",
@@ -7,6 +8,7 @@
     "remarks": "阻断udp443"
   },
   {
+    "type": "field",
     "outboundTag": "block",
     "domain": [
       "geosite:category-ads-all",
@@ -18,6 +20,7 @@
     "remarks": "广告与遥测"
   },
   {
+    "type": "field",
     "outboundTag": "block",
     "domain": [
       "geosite:category-porn"
@@ -26,6 +29,7 @@
     "remarks": "成人内容"
   },
   {
+    "type": "field",
     "outboundTag": "proxy",
     "domain": [
       "geosite:google"
@@ -34,6 +38,7 @@
     "remarks": "Google"
   },
   {
+    "type": "field",
     "outboundTag": "proxy",
     "domain": [
       "geosite:github"
@@ -42,6 +47,7 @@
     "remarks": "github"
   },
   {
+    "type": "field",
     "outboundTag": "proxy",
     "domain": [
       "geosite:telegram"
@@ -50,6 +56,7 @@
     "remarks": "telegram域名"
   },
   {
+    "type": "field",
     "outboundTag": "proxy",
     "ip": [
       "geoip:telegram"
@@ -58,6 +65,7 @@
     "remarks": "telegramIP"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "domain:240713.xyz",
@@ -72,6 +80,7 @@
     "remarks": "我的域名"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "geosite:microsoft"
@@ -80,6 +89,7 @@
     "remarks": "microsoft"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "ip": [
       "geoip:private"
@@ -88,6 +98,7 @@
     "remarks": "绕过局域网IP"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "geosite:private"
@@ -96,6 +107,7 @@
     "remarks": "绕过局域网域名"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "geosite:cloudflare"
@@ -104,6 +116,7 @@
     "remarks": "cloudflare域名"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "ip": [
       "geoip:cloudflare"
@@ -112,6 +125,7 @@
     "remarks": "cloudflareIP"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "ip": [
       "223.5.5.5",
@@ -154,6 +168,7 @@
     "remarks": "绕过中国公共DNSIP"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "domain:alidns.com",
@@ -166,6 +181,7 @@
     "remarks": "绕过中国公共DNS域名"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "ip": [
       "geoip:cn"
@@ -174,6 +190,7 @@
     "remarks": "绕过中国IP"
   },
   {
+    "type": "field",
     "outboundTag": "direct",
     "domain": [
       "geosite:cn"
@@ -182,7 +199,16 @@
     "remarks": "绕过中国域名"
   },
   {
-    "port": "",
+    "type": "field",
+    "outboundTag": "Proxy",
+    "domain": [
+      "geosite:gfw"
+    ],
+    "enabled": true,
+    "remarks": "GFW"
+  },
+  {
+    "type": "field",
     "network": "tcp,udp",
     "outboundTag": "proxy",
     "enabled": true,
