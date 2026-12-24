@@ -36,6 +36,14 @@
   {
     "outboundTag": "proxy",
     "domain": [
+      "geosite:github"
+    ],
+    "enabled": true,
+    "remarks": "github"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
       "geosite:telegram"
     ],
     "enabled": true,
