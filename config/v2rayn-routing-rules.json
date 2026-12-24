@@ -32,6 +32,19 @@
     "type": "field",
     "outboundTag": "proxy",
     "domain": [
+      "geosite:category-ai-chat-!cn",
+      "geosite:openai",
+      "geosite:anthropic",
+      "geosite:google-gemini",
+      "geosite:github-copilot"
+    ],
+    "enabled": true,
+    "remarks": "AI服务"
+  },
+  {
+    "type": "field",
+    "outboundTag": "proxy",
+    "domain": [
       "geosite:google"
     ],
     "enabled": true,
