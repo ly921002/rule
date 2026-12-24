@@ -83,6 +83,15 @@
     "type": "field",
     "outboundTag": "direct",
     "domain": [
+      "geosite:category-games@cn"
+    ],
+    "enabled": true,
+    "remarks": "games"
+  },
+  {
+    "type": "field",
+    "outboundTag": "direct",
+    "domain": [
       "geosite:microsoft"
     ],
     "enabled": true,
@@ -193,24 +202,26 @@
     "type": "field",
     "outboundTag": "direct",
     "domain": [
-      "geosite:cn"
+      "geosite:cn",
+      "geosite:china-list"
     ],
     "enabled": true,
     "remarks": "绕过中国域名"
   },
   {
     "type": "field",
-    "outboundTag": "Proxy",
+    "outboundTag": "proxy",
     "domain": [
-      "geosite:gfw"
+      "geosite:gfw",
+      "geosite:geolocation-!cn"
     ],
     "enabled": true,
-    "remarks": "GFW"
+    "remarks": "非中国域名"
   },
   {
     "type": "field",
-    "network": "tcp,udp",
     "outboundTag": "proxy",
+    "network": "tcp,udp",    
     "enabled": true,
     "remarks": "漏网之鱼"
   }
